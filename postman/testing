@@ -1,0 +1,1058 @@
+{
+	"info": {
+		"_postman_id": "5ffdb342-3d51-4c3b-9ae7-97f1dc114f34",
+		"name": "d3",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "29516267"
+	},
+	"item": [
+		{
+			"name": "1. GET /customers",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/customers"
+			},
+			"response": [
+				{
+					"name": "GET /customers",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:8080/customers"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "910"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"38e-L7Y6aanNTEccpIppSYI9QPMW6IU\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 04:30:53 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Customers fetched successfully\",\n    \"data\": [\n        {\n            \"id\": \"c001\",\n            \"name\": \"Nguyễn Văn A\",\n            \"email\": \"nguyenvana@example.com\",\n            \"age\": 28\n        },\n        {\n            \"id\": \"c002\",\n            \"name\": \"Trần Thị B\",\n            \"email\": \"tranthib@example.com\",\n            \"age\": 32\n        },\n        {\n            \"id\": \"c003\",\n            \"name\": \"Lê Văn C\",\n            \"email\": \"levanc@example.com\",\n            \"age\": 24\n        },\n        {\n            \"id\": \"c004\",\n            \"name\": \"Phạm Thị D\",\n            \"email\": \"phamthid@example.com\",\n            \"age\": 29\n        },\n        {\n            \"id\": \"c005\",\n            \"name\": \"Hoàng Văn E\",\n            \"email\": \"hoangvane@example.com\",\n            \"age\": 35\n        },\n        {\n            \"id\": \"c006\",\n            \"name\": \"Đỗ Thị F\",\n            \"email\": \"dothif@example.com\",\n            \"age\": 27\n        },\n        {\n            \"id\": \"c007\",\n            \"name\": \"Vũ Văn G\",\n            \"email\": \"vuvang@example.com\",\n            \"age\": 31\n        },\n        {\n            \"id\": \"c008\",\n            \"name\": \"Phan Thị H\",\n            \"email\": \"phanthih@example.com\",\n            \"age\": 26\n        },\n        {\n            \"id\": \"c009\",\n            \"name\": \"Ngô Văn I\",\n            \"email\": \"ngovani@example.com\",\n            \"age\": 33\n        },\n        {\n            \"id\": \"c010\",\n            \"name\": \"Đặng Thị K\",\n            \"email\": \"dangthik@example.com\",\n            \"age\": 30\n        },\n        {\n            \"id\": \"b2b083965e54ef8ba6d2fbc675905eb3\",\n            \"name\": \"test01\",\n            \"email\": \"test01@gmail.com\",\n            \"age\": 25\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "2. GET /customers/:id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/customers/c003"
+			},
+			"response": [
+				{
+					"name": "GET /customers/:id",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:8080/customers/c003"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "122"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"7a-QHz0/d9uDEtg8ZOsni5fIWbUXu0\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 04:31:55 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Customer fetched successfully\",\n    \"data\": {\n        \"id\": \"c003\",\n        \"name\": \"Lê Văn C\",\n        \"email\": \"levanc@example.com\",\n        \"age\": 24\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "3. GET /customers/:customerId/orders",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/customers/c001/orders"
+			},
+			"response": [
+				{
+					"name": "GET /customers/:customerId/orders",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:8080/customers/c001/orders"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "137"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"89-gCVVN88VHwLxrPGlhPVTJMz/Hb0\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 04:36:55 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Order fetched successfully\",\n    \"data\": [\n        {\n            \"id\": \"o001\",\n            \"customerId\": \"c001\",\n            \"productId\": \"p002\",\n            \"quantity\": 1,\n            \"totalPrice\": 15000000\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "4. GET /orders/highvalue",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/orders/highvalue"
+			},
+			"response": [
+				{
+					"name": "GET /orders/highvalue",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": "http://localhost:8080/orders/highvalue"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "226"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"e2-Dp2UAMnuLhcQOdaP7SzDuHCPoMs\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 04:37:03 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Orders fetched successfully\",\n    \"data\": [\n        {\n            \"id\": \"o001\",\n            \"customerId\": \"c001\",\n            \"productId\": \"p002\",\n            \"quantity\": 1,\n            \"totalPrice\": 15000000\n        },\n        {\n            \"id\": \"o002\",\n            \"customerId\": \"c003\",\n            \"productId\": \"p001\",\n            \"quantity\": 2,\n            \"totalPrice\": 14000000\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "5. GET /products?minPrice&maxPrice",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/products?minPrice=b&maxPrice=abc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"products"
+					],
+					"query": [
+						{
+							"key": "minPrice",
+							"value": "b"
+						},
+						{
+							"key": "maxPrice",
+							"value": "abc"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Successfully, number input",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/products?minPrice=5000000&maxPrice=10000000",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"products"
+							],
+							"query": [
+								{
+									"key": "minPrice",
+									"value": "5000000"
+								},
+								{
+									"key": "maxPrice",
+									"value": "10000000"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "725"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"2d5-IVy8ZfRJ/AjtEq79XwX5HcV5a20\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 04:37:09 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Products fetched successfully\",\n    \"data\": [\n        {\n            \"id\": \"p001\",\n            \"name\": \"Điện thoại\",\n            \"price\": 7000000,\n            \"quantity\": 100\n        },\n        {\n            \"id\": \"p002\",\n            \"name\": \"Laptop\",\n            \"price\": 15000000,\n            \"quantity\": 50\n        },\n        {\n            \"id\": \"p003\",\n            \"name\": \"Máy tính bảng\",\n            \"price\": 8000000,\n            \"quantity\": 80\n        },\n        {\n            \"id\": \"p004\",\n            \"name\": \"Tai nghe\",\n            \"price\": 500000,\n            \"quantity\": 200\n        },\n        {\n            \"id\": \"p005\",\n            \"name\": \"Chuột không dây\",\n            \"price\": 300000,\n            \"quantity\": 150\n        },\n        {\n            \"id\": \"p006\",\n            \"name\": \"Bàn phím cơ\",\n            \"price\": 1200000,\n            \"quantity\": 60\n        },\n        {\n            \"id\": \"p007\",\n            \"name\": \"Màn hình\",\n            \"price\": 4000000,\n            \"quantity\": 70\n        },\n        {\n            \"id\": \"p008\",\n            \"name\": \"Ổ cứng SSD\",\n            \"price\": 2000000,\n            \"quantity\": 90\n        },\n        {\n            \"id\": \"p009\",\n            \"name\": \"Pin dự phòng\",\n            \"price\": 600000,\n            \"quantity\": 110\n        },\n        {\n            \"id\": \"p010\",\n            \"name\": \"Loa Bluetooth\",\n            \"price\": 1500000,\n            \"quantity\": 85\n        }\n    ]\n}"
+				},
+				{
+					"name": "Invalid, not a number input",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/products?minPrice=b&maxPrice=abc",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"products"
+							],
+							"query": [
+								{
+									"key": "minPrice",
+									"value": "b"
+								},
+								{
+									"key": "maxPrice",
+									"value": "abc"
+								}
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "33"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"21-GjmoGKcRZH0TuqxsjZZTL7y6YVE\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 07:32:28 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Invalid price range\"\n}"
+				}
+			]
+		},
+		{
+			"name": "6. POST /customers",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"name\": \"test number 6\",\r\n \"email\": \"test06@gmail.com\",\r\n \"age\": 22\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/customers"
+			},
+			"response": [
+				{
+					"name": "Create successfully",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n \"name\": \"test number 1\",\r\n \"email\": \"test01@gmail.com\",\r\n \"age\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/customers"
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "155"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"9b-zKm8xJFwU4LNyg9Pgd+msjKZ/u0\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 05:28:20 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Customer created successfully\",\n    \"data\": {\n        \"id\": \"2d408180-1193-4ac2-abec-7dfcbb1b30b6\",\n        \"name\": \"test number 1\",\n        \"email\": \"test01@gmail.com\",\n        \"age\": 20\n    }\n}"
+				},
+				{
+					"name": "Existed email",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n \"name\": \"test number 1\",\r\n \"email\": \"test01@gmail.com\",\r\n \"age\": 20\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/customers"
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "35"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"23-KQ3/e+mAkeVNJPcwOwO5jkYHg0U\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 05:32:43 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Email already existed\"\n}"
+				}
+			]
+		},
+		{
+			"name": "7. POST /orders",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"customerId\": \"ad8c9667-6bdf-43d9-aefe-ad025b122ff1\",\r\n    \"productId\": \"p011\",\r\n    \"quantity\": 2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/orders"
+			},
+			"response": [
+				{
+					"name": "successfully",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"customerId\": \"2d408180-1193-4ac2-abec-7dfcbb1b30b6\",\r\n    \"productId\": \"p011\",\r\n    \"quantity\": 50\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders"
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "198"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"c6-XNOVuelJXpZpgYLcP8cpm/2ReWo\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 16:45:13 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Order created successfully\",\n    \"data\": {\n        \"id\": \"d8f4dbf0-194c-49ac-886f-dc5eaa92c562\",\n        \"customerId\": \"2d408180-1193-4ac2-abec-7dfcbb1b30b6\",\n        \"productId\": \"p011\",\n        \"quantity\": 50,\n        \"totalPrice\": 499950\n    }\n}"
+				},
+				{
+					"name": "quantity < 0",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"customerId\": \"2d408180-1193-4ac2-abec-7dfcbb1b30b6\",\r\n    \"productId\": \"p011\",\r\n    \"quantity\": -5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders"
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "48"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"30-h9alXFRqXuCnQjumg4j222Ko+zI\""
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 16 Aug 2025 16:47:30 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Quantity must be greater than zero\"\n}"
+				},
+				{
+					"name": "customer not found",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"customerId\": \"c001555\",\r\n    \"productId\": \"p011\",\r\n    \"quantity\": 100\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders"
+					},
+					"status": "Not Found",
+					"code": 404,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "32"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"20-TCdLIwne6vdEyHthj1VwutOB3Kg\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 03:18:29 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Customer not found\"\n}"
+				}
+			]
+		},
+		{
+			"name": "8. PUT /orders/:orderId",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"quantity\": 100\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/orders/d8f4dbf0-194c-49ac-886f-dc5eaa92c562"
+			},
+			"response": [
+				{
+					"name": "new quantity = current",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"quantity\": 50\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders/d8f4dbf0-194c-49ac-886f-dc5eaa92c562"
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "53"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"35-ZL0sUlD7pzz2MPBcoBxQGUpe9bc\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 03:08:00 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Quantity is the same. No need to update\"\n}"
+				},
+				{
+					"name": "new quantity > current",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"quantity\": 150\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders/d8f4dbf0-194c-49ac-886f-dc5eaa92c562"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "249"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"f9-Y0ytfs8GM6zmjLe6cQ/MIvnrzGE\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 03:08:24 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Order updated successfully\",\n    \"data\": {\n        \"orderId\": \"d8f4dbf0-194c-49ac-886f-dc5eaa92c562\",\n        \"customerId\": \"2d408180-1193-4ac2-abec-7dfcbb1b30b6\",\n        \"productId\": \"p011\",\n        \"quantity\": 150,\n        \"totalPrice\": 1499850,\n        \"id\": \"d8f4dbf0-194c-49ac-886f-dc5eaa92c562\"\n    }\n}"
+				},
+				{
+					"name": "new quantity < current",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"quantity\": 100\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders/d8f4dbf0-194c-49ac-886f-dc5eaa92c562"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "248"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"f8-CJYbomBtxN32WvXz2Kw9JPxuWpI\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 03:09:16 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Order updated successfully\",\n    \"data\": {\n        \"orderId\": \"d8f4dbf0-194c-49ac-886f-dc5eaa92c562\",\n        \"customerId\": \"2d408180-1193-4ac2-abec-7dfcbb1b30b6\",\n        \"productId\": \"p011\",\n        \"quantity\": 100,\n        \"totalPrice\": 999900,\n        \"id\": \"d8f4dbf0-194c-49ac-886f-dc5eaa92c562\"\n    }\n}"
+				},
+				{
+					"name": "quantity NaN",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"quantity\": \"abc\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders/d8f4dbf0-194c-49ac-886f-dc5eaa92c562"
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "39"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"27-4o2clZ6KG0bjTikB+g6IRXej7Qc\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 03:10:10 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Quantity must be a number\"\n}"
+				},
+				{
+					"name": "order not found",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"quantity\": 1000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "http://localhost:8080/orders/d8f4dbf0-194c-49ac-886f-dc5eaa92c562jwefhiuoefqeq"
+					},
+					"status": "Not Found",
+					"code": 404,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "29"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"1d-fZXiF03Bm+R1qrG0y4tL2TyWwOk\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 03:15:32 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Order not found\"\n}"
+				}
+			]
+		},
+		{
+			"name": "9. DELETE - Xóa khách hàng",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": "http://localhost:8080/customers/ad8c9667-6bdf-43d9-aefe-ad025b122ff1"
+			},
+			"response": [
+				{
+					"name": "customer not found",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"customerId\": \"c001\",\r\n    \"productId\": \"p011\",\r\n    \"quantity\": 200\r\n}"
+						},
+						"url": "http://localhost:8080/customers/c001"
+					},
+					"status": "Not Found",
+					"code": 404,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "32"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"20-TCdLIwne6vdEyHthj1VwutOB3Kg\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 05:19:12 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Customer not found\"\n}"
+				},
+				{
+					"name": "9. DELETE - Xóa khách hàng",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": "http://localhost:8080/customers/ad8c9667-6bdf-43d9-aefe-ad025b122ff1"
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "43"
+						},
+						{
+							"key": "ETag",
+							"value": "W/\"2b-I1hiO/USZhyUKqOhODBip+hHZQk\""
+						},
+						{
+							"key": "Date",
+							"value": "Sun, 17 Aug 2025 06:00:27 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Customer deleted successfully\"\n}"
+				}
+			]
+		}
+	]
+}
